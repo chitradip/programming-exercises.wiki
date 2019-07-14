@@ -8,3 +8,6 @@ Implement a fix size cache where eviction is only by size and least recently use
 2. Sorted powers of primes. 
 
 Given a prime number generator, output a sequence of powers of primes. 
+
+
+3. 
